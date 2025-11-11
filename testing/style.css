@@ -1,0 +1,49 @@
+.navbar-brand{
+  font-weight: bold;
+}
+
+.nav-item {
+  margin: auto;
+  margin-right: 15px;
+}
+
+.carousel-item img {
+  height: 400PX;       
+}
+
+.text {
+  margin-left: 25px;
+}
+
+.movie-card {
+  max-width: 300px;
+  margin: 20px auto;
+}
+    
+.movie-card img {
+  height: 400px;
+  object-fit: cover;
+}
+
+.card-text{
+  margin-bottom: 2px;
+}
+
+.btn{
+  margin-top: 14px;
+}
+
+.error {
+  color: red;
+  font-size: 0.9em;
+}
+
+footer {
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+.tren{
+  margin-left: 10px;
+}
